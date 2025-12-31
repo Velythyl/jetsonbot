@@ -1,5 +1,5 @@
 numpy
-cbor2==4.1.2
+cbor2==5.8.0
 zuper-nodes-z5>=5.0.9
 zuper-typing-z5>=5.0.12
 zuper-ipce-z5>=5.1.2
